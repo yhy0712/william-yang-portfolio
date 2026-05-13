@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Huayu (William) Yang · Data Scientist</title>
+  <meta name="description" content="Portfolio of Huayu (William) Yang — Data Scientist, U of T MMA 2026." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📁%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Third-party libs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="desktop">
+    <!-- Wallpaper hello words -->
+    <div class="hellos">
+      <span class="hw hw1">Hello</span><span class="hw hw2">你好</span><span class="hw hw3">Bonjour</span>
+      <span class="hw hw4">こんにちは</span><span class="hw hw5">안녕하세요</span><span class="hw hw6">Hola</span>
+      <span class="hw hw7">Ciao</span><span class="hw hw8">Merhaba</span><span class="hw hw9">Olá</span>
+    </div>
+
+    <!-- Name — top center -->
+    <div id="wp-name">
+      <div class="wpn-pre">My name is</div>
+      <div class="wpn-name">
+        <span class="wpn-hu">Huayu</span>
+        <span class="wpn-wm">(William)</span>
+        <span class="wpn-ya">Yang</span>
+      </div>
+      <div class="wpn-role">Data Scientist · <span id="tw"></span><span class="cur">|</span></div>
+      <div class="hpills">
+        <span class="pill">🎓 U of T MMA 2026</span>
+        <span class="pill">📍 Toronto</span>
+      </div>
+    </div>
+
+    <!-- Journey card — bottom-right -->
+    <div id="wp-journey">
+      <div class="j-card">
+        <div class="j-cities">
+          <div class="j-city">
+            <div class="j-img-wrap">
+              <svg class="j-svg" viewBox="0 0 130 78" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="shSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#7b3fa0"/><stop offset="30%" stop-color="#d4607a"/>
+                    <stop offset="52%" stop-color="#f09060"/><stop offset="68%" stop-color="#f5b870"/>
+                    <stop offset="100%" stop-color="#c47050"/>
+                  </linearGradient>
+                </defs>
+                <rect width="130" height="78" fill="url(#shSky)"/>
+                <rect x="0" y="48" width="15" height="30" fill="rgba(12,6,30,.6)" rx="1"/>
+                <path d="M33,78 L35,64 L37,78Z" fill="rgba(10,5,28,.85)"/>
+                <ellipse cx="35" cy="60" rx="4.5" ry="4.5" fill="rgba(180,80,180,.8)"/>
+                <rect x="34" y="30" width="1.8" height="32" fill="rgba(10,5,28,.85)"/>
+                <ellipse cx="35" cy="30" rx="3" ry="3" fill="rgba(180,80,180,.8)"/>
+                <rect x="34.3" y="11" width="1.3" height="20" fill="rgba(10,5,28,.85)"/>
+                <path d="M48,78 L49,66 L55,66 L56,78Z" fill="rgba(12,6,30,.7)"/>
+                <path d="M49,66 L50,54 L54,54 L55,66Z" fill="rgba(12,6,30,.7)"/>
+                <path d="M50,54 L51,42 L53,42 L54,54Z" fill="rgba(12,6,30,.7)"/>
+                <rect x="63" y="37" width="10" height="41" fill="rgba(12,6,30,.75)"/>
+                <path d="M63,37 L64.5,27 L72.5,27 L74,37Z" fill="rgba(12,6,30,.75)"/>
+                <path d="M67,28 L68.5,24 L72,24 L73.5,28Z" fill="url(#shSky)"/>
+                <path d="M84,78 L82,54 Q80,37 81,20 Q83,7 85,4 Q87,7 89,20 Q90,37 88,54 L86,78Z" fill="rgba(10,5,28,.82)"/>
+                <rect x="0" y="72" width="130" height="6" fill="rgba(6,3,18,.4)"/>
+              </svg>
+              <img id="imgSH" class="j-img" alt="Shanghai" />
+            </div>
+            <div class="j-nm">Shanghai</div><div class="j-code">PVG</div>
+          </div>
+          <div class="j-sep">
+            <div class="j-plane">✈</div>
+            <div class="j-line"></div>
+            <div class="j-km">~10,600 km</div>
+          </div>
+          <div class="j-city">
+            <div class="j-img-wrap">
+              <svg class="j-svg" viewBox="0 0 130 78" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="toSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#040e26"/><stop offset="40%" stop-color="#0e1c4c"/>
+                    <stop offset="65%" stop-color="#162268"/><stop offset="100%" stop-color="#081436"/>
+                  </linearGradient>
+                  <radialGradient id="toGlow" cx="0.38" cy="0.55" r="0.28">
+                    <stop offset="0%" stop-color="rgba(185,70,195,.2)"/>
+                    <stop offset="100%" stop-color="transparent"/>
+                  </radialGradient>
+                </defs>
+                <rect width="130" height="78" fill="url(#toSky)"/>
+                <rect width="130" height="78" fill="url(#toGlow)"/>
+                <rect x="0" y="47" width="18" height="31" fill="rgba(6,10,32,.85)" rx="1"/>
+                <ellipse cx="37" cy="64" rx="21" ry="12" fill="rgba(18,45,120,.65)"/>
+                <ellipse cx="37" cy="62" rx="19" ry="10" fill="rgba(12,32,108,.75)"/>
+                <line x1="54" y1="2" x2="54" y2="18" stroke="rgba(170,55,192,.9)" stroke-width="1.4"/>
+                <rect x="53" y="18" width="2.3" height="17" fill="rgba(170,55,192,.9)"/>
+                <rect x="47" y="33" width="13" height="7" rx="2.5" fill="rgba(192,70,212,.95)"/>
+                <rect x="52.5" y="40" width="2.6" height="17" fill="rgba(170,55,192,.9)"/>
+                <path d="M54,57 L44,72 L49,72 L54,64 L59,72 L64,72 Z" fill="rgba(170,55,192,.9)"/>
+                <rect x="68" y="44" width="14" height="34" fill="rgba(6,10,32,.85)" rx="1"/>
+                <rect x="84" y="50" width="12" height="28" fill="rgba(7,11,33,.8)" rx="1"/>
+                <rect x="0" y="67" width="130" height="11" fill="rgba(5,13,42,.55)"/>
+              </svg>
+              <img id="imgTO" class="j-img" alt="Toronto" />
+            </div>
+            <div class="j-nm">Toronto</div><div class="j-code">YYZ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Draggable folders -->
+    <div id="di-area">
+      <div class="desk-icon" data-win="projects"><div class="di-icon">🔬</div><div class="di-label">Projects</div></div>
+      <div class="desk-icon" data-win="competitions"><div class="di-icon">🏆</div><div class="di-label">Awards</div></div>
+      <div class="desk-icon" data-win="resume"><div class="di-icon">📄</div><div class="di-label">Resume</div></div>
+      <div class="desk-icon" data-win="hobby"><div class="di-icon">⚽</div><div class="di-label">Hobbies</div></div>
+      <div class="desk-icon" data-win="travelmap"><div class="di-icon">✈️</div><div class="di-label">Travel</div></div>
+      <div class="desk-icon" data-win="pets"><div class="di-icon">🐾</div><div class="di-label">Pets</div></div>
+      <div class="desk-icon" data-win="qa"><div class="di-icon">🤖</div><div class="di-label">Ask Me</div></div>
+      <div class="desk-icon" data-win="message"><div class="di-icon">✉️</div><div class="di-label">Drop a Line</div></div>
+    </div>
+
+    <!-- Dock -->
+    <div id="dock">
+      <div class="dk-item" data-win="projects"><div class="dk-ico">🔬</div><div class="dk-lbl">Projects</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="competitions"><div class="dk-ico">🏆</div><div class="dk-lbl">Awards</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="resume"><div class="dk-ico">📄</div><div class="dk-lbl">Resume</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="hobby"><div class="dk-ico">⚽</div><div class="dk-lbl">Hobbies</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="travelmap"><div class="dk-ico">✈️</div><div class="dk-lbl">Travel</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="pets"><div class="dk-ico">🐾</div><div class="dk-lbl">Pets</div><div class="dk-dot"></div></div>
+      <div class="dk-sep"></div>
+      <div class="dk-item" data-win="qa"><div class="dk-ico">🤖</div><div class="dk-lbl">Ask Me</div><div class="dk-dot"></div></div>
+      <div class="dk-item" data-win="message"><div class="dk-ico">✉️</div><div class="dk-lbl">Drop a Line</div><div class="dk-dot"></div></div>
+    </div>
+  </div>
+
+  <!-- ============ Window templates ============ -->
+
+  <template id="tpl-projects">
+    <div class="wpad">
+      <div class="wsec">experiments · projects</div>
+      <div class="wtit">Lab Notebooks</div>
+      <p class="proj-note">Click any project for details. PDFs are watermarked — downloading is disabled.</p>
+      <div class="proj-grid">
+        <div class="pc" data-proj="steambot">
+          <div class="pc-hdr"><div class="pc-icon">🤖</div></div>
+          <div class="pc-title">SteamBot RAG Customer Support</div>
+          <div class="pc-period">Jan 2026 – Mar 2026</div>
+          <div class="pc-desc">Multi-module RAG chatbot using 326 Steam policy chunks &amp; 761 game records. ChromaDB retrieval, intent routing, Streamlit UI, SQLite persistence.</div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">NLP</span></div>
+          <a href="https://github.com/ringrongree/LLM-team9-proj" target="_blank" rel="noopener" class="pc-gh" data-stop>📂 GitHub</a>
+        </div>
+        <div class="pc" data-proj="cocoa">
+          <div class="pc-hdr"><div class="pc-icon">📈</div><span class="pdf-badge">PDF</span></div>
+          <div class="pc-title">Cocoa Price Time Series Forecasting</div>
+          <div class="pc-period">Winter 2025</div>
+          <div class="pc-desc">R dataset: cocoa prices, Ghana weather, USD/GHS FX. ARIMAX, SARIMAX, ETS, GARCH, LSTM comparison.</div>
+          <div class="tags"><span class="tag">R</span><span class="tag">LSTM</span><span class="tag">ARIMAX</span><span class="tag">GARCH</span></div>
+        </div>
+        <div class="pc" data-proj="expedia">
+          <div class="pc-hdr"><div class="pc-icon">🏨</div><span class="pdf-badge">PDF</span></div>
+          <div class="pc-title">Expedia Hotel Rating Analysis</div>
+          <div class="pc-period">Winter 2022</div>
+          <div class="pc-desc">Multiple linear regression on Expedia data — star rating vs review count with advertisement/cancellation interactions.</div>
+          <div class="tags"><span class="tag">R</span><span class="tag">Linear Regression</span></div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-competitions">
+    <div class="wpad">
+      <div class="wsec">results · competitions</div>
+      <div class="wtit">On the Leaderboard</div>
+      <div class="comp-grid">
+        <div class="cc">
+          <div class="cc-medal">🥇</div>
+          <div><span class="cc-place gold">1st Place</span></div>
+          <div class="cc-name">Rotman MMA Datathon</div>
+          <div class="cc-org">UofT · Rotman School · 2025</div>
+          <div class="cc-desc">Top placement in Rotman's flagship data analytics competition among MMA cohort.</div>
+          <div class="tags" style="margin-top:7px"><span class="tag">Analytics</span><span class="tag">ML</span></div>
+          <a href="https://github.com/BullDF/IMI-Case-Comp" target="_blank" rel="noopener" class="cc-gh">📂 GitHub</a>
+        </div>
+        <div class="cc">
+          <div class="cc-medal">🥈</div>
+          <div><span class="cc-place silver">2nd Place</span></div>
+          <div class="cc-name">Toronto Police Service Analytics</div>
+          <div class="cc-org">Toronto Police Service · 2025</div>
+          <div class="cc-desc">Runner-up in public safety data challenge using TPS operational datasets.</div>
+          <div class="tags" style="margin-top:7px"><span class="tag">Public Safety</span></div>
+        </div>
+        <div class="cc-entry">
+          <div style="font-size:24px">📊</div>
+          <div class="cc-name">IMI Big Data &amp; AI — AML Detection</div>
+          <div class="cc-org">IMI Competition · Winter 2026 · Participated</div>
+          <div class="cc-desc">126 AML features, 900+ accounts, class imbalance. Benchmarked XGBoost, LR, HistGradientBoosting.</div>
+          <div class="tags" style="margin-top:7px"><span class="tag">XGBoost</span><span class="tag">AML</span><span class="tag">Python</span></div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-resume">
+    <div class="wpad">
+      <button class="res-dl-btn" data-action="download-resume">⬇ Download PDF</button>
+      <div class="rdoc">
+        <div class="rd-name">Huayu (William) Yang</div>
+        <div class="rd-ct">Toronto, Canada · (437) 349-9382 · <a href="mailto:williamyhy.yang@mail.utoronto.ca">williamyhy.yang@mail.utoronto.ca</a> · <a href="https://linkedin.com/in/yang0712">linkedin.com/in/yang0712</a></div>
+        <hr class="rd-hr"/>
+        <div class="rd-sec">
+          <div class="rd-sh">Skills</div>
+          <div class="rd-sk"><strong>Technical:</strong> Python, SQL, R, Git/GitHub, ChromaDB, Streamlit, Power BI, Tableau</div>
+          <div class="rd-sk"><strong>Modelling:</strong> Machine Learning, Supervised Learning, Unsupervised Learning, NLP, RAG, Feature Engineering, Model Evaluation, Prompt Engineering, Error Analysis, Data Visualization</div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Education</div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">University of Toronto — Rotman School of Management</span><span class="rd-date">Expected Jun 2026</span></div>
+            <div class="rd-org">Master of Management Analytics · Toronto, Canada</div>
+            <ul class="rd-ul">
+              <li>Coursework: AI and Deep Learning Tools; Machine Learning Analytics; Modelling Tools for Predictive Analytics</li>
+              <li>Awards: Rotman MMA Datathon — 1st Place; Toronto Police Service Data Analytics Competition — 2nd Place</li>
+            </ul>
+          </div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">University of Toronto</span><span class="rd-date">Sep 2021 – Jun 2025</span></div>
+            <div class="rd-org">B.Sc. Mathematics &amp; Its Application (Probability/Statistics) Specialist; Statistics Major</div>
+            <ul class="rd-ul"><li>CGPA: 3.82/4.00; Dean's List Scholar (2022, 2023, 2024); New College In-Course Scholarship (2024)</li></ul>
+          </div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Internship Experience</div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">Anti-Money Laundering Analyst Intern — CIBC</span><span class="rd-date">Jan 2026 – Present</span></div>
+            <div class="rd-org">Toronto, Canada</div>
+            <ul class="rd-ul">
+              <li>Designed Python-based AI-assisted examiner support model — reduced review time 7 days → 1 day across 600+ PDFs</li>
+              <li>Calibrated retrieval relevance by examination scope, line of business, and strategic business unit</li>
+              <li>Applied prompt engineering to produce structured, evidence-based regulatory responses</li>
+            </ul>
+          </div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">Large Language Model Engineer Intern — Cool AI Technology (Codejoy)</span><span class="rd-date">May 2025 – Jul 2025</span></div>
+            <div class="rd-org">Shanghai, China</div>
+            <ul class="rd-ul"><li>Optimized AI agent prompts and workflow logic; demo MVP contributed to 30%+ pilot-to-project conversion</li></ul>
+          </div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Project Experience</div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">SteamBot RAG Customer Support Assistant</span><span class="rd-date">Jan–Mar 2026</span></div>
+            <ul class="rd-ul"><li>RAG chatbot; ChromaDB retrieval, intent routing, Streamlit UI, SQLite session persistence</li></ul>
+          </div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">IMI Competition — AML Suspicious Account Detection</span><span class="rd-date">Winter 2026</span></div>
+            <ul class="rd-ul"><li>126 AML-grounded features, 900+ accounts, class imbalance; XGBoost, LR, HistGradientBoosting benchmarks</li></ul>
+          </div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">Cocoa Price Time Series Forecasting</span><span class="rd-date">Winter 2025</span></div>
+            <ul class="rd-ul"><li>R: cocoa prices, Ghana climate, USD/GHS FX; ARIMAX, SARIMAX, ETS, GARCH, LSTM compared</li></ul>
+          </div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">Expedia Customer Preference Analysis</span><span class="rd-date">Winter 2022</span></div>
+            <ul class="rd-ul"><li>MLR on Expedia data; star rating vs review count with advertisement/cancellation interactions</li></ul>
+          </div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Research Experience</div>
+          <div class="rd-ent">
+            <div class="rd-row"><span class="rd-role">Research Assistant — UofT Dept. of Applied Psychology &amp; Human Development</span><span class="rd-date">Sep 2024 – Feb 2025</span></div>
+            <ul class="rd-ul"><li>Reviewed interpretable ML methods; authored papers on GAMs in psychological studies</li></ul>
+          </div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Activities &amp; Certifications</div>
+          <div class="rd-ent"><div class="rd-row"><span class="rd-role">SQL for Data Science Certificate — UC Davis</span><span class="rd-date">2024</span></div></div>
+          <div class="rd-ent"><div class="rd-row"><span class="rd-role">Intramural Badminton Team Captain — UofT</span><span class="rd-date">Sep–Nov 2023</span></div></div>
+          <div class="rd-ent"><div class="rd-row"><span class="rd-role">Volunteer Note-Taker &amp; Tutor — UofT Accessibility Services</span><span class="rd-date">Sep 2023 – Apr 2024</span></div></div>
+        </div>
+        <div class="rd-sec">
+          <div class="rd-sh">Additional</div>
+          <div class="rd-sk"><strong>Languages:</strong> Mandarin (Proficient), Cantonese (Intermediate)</div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-hobby">
+    <div class="wpad">
+      <div class="wsec">side experiments · hobbies</div>
+      <div class="wtit">Off the Clock</div>
+      <div class="hob-grid">
+        <div class="hc" data-toast="🏸 Badminton — more details coming soon!"><div class="hc-icon">🏸</div><div class="hc-name">Badminton</div><div class="hc-sub">Team Captain · UofT</div></div>
+        <div class="hc travel" data-open="travelmap"><div class="hc-icon">✈️</div><div class="hc-name">Travelling</div><div class="hc-sub">19 cities · 3 continents</div></div>
+        <div class="hc" data-toast="🎸 Guitar — more details coming soon!"><div class="hc-icon">🎸</div><div class="hc-name">Guitar</div><div class="hc-sub">Click to explore</div></div>
+        <div class="hc" data-toast="🏀 Basketball — more details coming soon!"><div class="hc-icon">🏀</div><div class="hc-name">Basketball</div><div class="hc-sub">Click to explore</div></div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-travelmap">
+    <div>
+      <div class="tmap-header">
+        <div><h3>Around the World</h3><p>Hover a dot to see the name · Shanghai ↔ Toronto flight arc</p></div>
+        <div class="tstats">
+          <div><div class="tstat-num">19</div><div class="tstat-label">Cities</div></div>
+          <div><div class="tstat-num">3</div><div class="tstat-label">Continents</div></div>
+          <div><div class="tstat-num">7</div><div class="tstat-label">Countries</div></div>
+        </div>
+      </div>
+      <div class="map-outer" id="tmap-outer">
+        <div class="map-loading" id="tmap-loading">Loading map…</div>
+        <svg id="tmap-svg"></svg>
+        <div class="city-tip" id="tmap-tip"></div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-pets">
+    <div class="wpad">
+      <div class="wsec">key variables · pets</div>
+      <div class="wtit">The Most Important Variables</div>
+      <div class="pets-grid">
+        <div class="petc">
+          <div class="pet-photo">🐱<img id="petimg-chestnut" class="pet-img" alt="Chestnut" /></div>
+          <div class="pet-info">
+            <div class="pet-nm">Chestnut</div>
+            <div class="pet-sp">British Shorthair · 5 years</div>
+          </div>
+        </div>
+        <div class="petc">
+          <div class="pet-photo">🐍<img id="petimg-milos" class="pet-img" alt="Milos" /></div>
+          <div class="pet-info">
+            <div class="pet-nm">Milos</div>
+            <div class="pet-sp">Ball Python · 1 year</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-qa">
+    <div class="qa-wrap">
+      <div class="qa-chips">
+        <button class="qa-chip" data-q="What projects use Python?">Python projects?</button>
+        <button class="qa-chip" data-q="What is William's GPA?">GPA?</button>
+        <button class="qa-chip" data-q="What competitions has William won?">Awards?</button>
+        <button class="qa-chip" data-q="Tell me about SteamBot">SteamBot?</button>
+        <button class="qa-chip" data-q="What tools does William know?">Tools?</button>
+      </div>
+      <div class="qa-chat" id="qa-chat">
+        <div class="qa-msg assistant"><div class="qa-av">🤖</div><div class="qa-bub">Hi! Ask me anything about William's skills, projects, or experience.</div></div>
+      </div>
+      <div class="qa-irow">
+        <input type="text" id="qa-input" class="qa-inp" placeholder="Ask about William..." />
+        <button class="qa-snd" id="qa-snd">→</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-message">
+    <div class="wpad">
+      <div class="wsec">reach out</div>
+      <div class="wtit">Drop a Line</div>
+      <p class="mf-intro">Have an opportunity, question, or just want to say hi? Fill in the form and I'll get back to you.</p>
+      <form id="mf-form">
+        <div class="mf-field"><label class="mf-label">Name</label><input type="text" name="name" class="mf-inp" placeholder="Your name" required /></div>
+        <div class="mf-field"><label class="mf-label">Email</label><input type="email" name="email" class="mf-inp" placeholder="your@email.com" required /></div>
+        <div class="mf-field"><label class="mf-label">Message</label><textarea name="message" class="mf-inp mf-ta" placeholder="What's on your mind?" required></textarea></div>
+        <button type="submit" class="mf-btn" id="mf-submit">Send Message ✉️</button>
+      </form>
+      <div class="mf-success" id="mf-success"><div class="mf-s-icon">✅</div><h3>Message sent!</h3><p>Thanks for reaching out. I'll get back to you soon.</p></div>
+      <p class="mf-note">
+        Set <code>FORMSPREE_ID</code> in <code>frontend/js/config.js</code> with your own
+        <a href="https://formspree.io" target="_blank" rel="noopener" style="color:var(--accent)">Formspree</a> form ID to receive messages.
+      </p>
+    </div>
+  </template>
+
+  <!-- PDF Modal -->
+  <div id="pdfModal">
+    <div class="pdf-shell">
+      <div class="pdf-wm-overlay"></div>
+      <div class="pdf-top">
+        <span class="pdf-title" id="pdfTitle">Document</span>
+        <button class="pdf-close" id="pdfClose">✕</button>
+      </div>
+      <div class="pdf-wm-bar">⚠ PORTFOLIO ONLY — NOT FOR DISTRIBUTION — WATERMARKED</div>
+      <div id="pdfPages"></div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <!-- App scripts -->
+  <script src="./js/config.js"></script>
+  <script src="./js/widgets.js"></script>
+  <script src="./js/desktop.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
